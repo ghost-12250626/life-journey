@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Life Journey – 人生でやりたいこと",
+  "short_name": "Life Journey",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f3ea",
+  "theme_color": "#f5f3ea",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
